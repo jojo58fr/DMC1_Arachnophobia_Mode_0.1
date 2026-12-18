@@ -1,0 +1,10 @@
+Arachnophobia mode 0.1 - TakuDev
+
+PC / Steam - Devil May Cry 1 (HD Collection)
+
+Extraire le ZIP puis ouvrir Arachnophobia_mode.exe.
+Python n'est pas necessaire dans le paquet PC compile.
+Instructions completes : README_FR.md / README_EN.md.
+
+Petites araignees encore presentes en mission 2 avant la fin.
+Cinematiques non modifiees.
