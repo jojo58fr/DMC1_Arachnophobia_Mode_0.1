@@ -23,6 +23,8 @@ Prévoir environ trois fois la taille de l’archive en espace libre. En cas d�
 
 L’installateur vérifie les empreintes des modèles, prépare une archive temporaire et contrôle son intégrité. Il conserve l’original à côté du fichier du jeu sous le nom `dmc1-0.nbz.arachno-backup`. Ne pas supprimer cette sauvegarde.
 
+![Capture de l’installateur Arachnophobia mode — interface en anglais](docs/images/installer.png)
+
 ## Désinstallation et mise à jour
 
 Fermer le jeu, ouvrir le même installateur, sélectionner la même archive, puis cliquer sur **Restaurer** et confirmer. La sauvegarde du prototype 0.1 utilise le même nom et reste compatible si les modèles correspondent.

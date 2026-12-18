@@ -23,6 +23,8 @@ Allow approximately three times the archive size in free disk space. If access i
 
 The installer checks model hashes, builds a temporary archive and verifies its integrity. It keeps the original beside the game archive as `dmc1-0.nbz.arachno-backup`. Keep this backup.
 
+![Arachnophobia mode installer — English interface](docs/images/installer.png)
+
 ## Uninstalling and updating
 
 Close the game, open the same installer, select the same archive, click **Restore** and confirm. The prototype 0.1 backup uses the same name and remains compatible if the models match.

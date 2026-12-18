@@ -14,6 +14,8 @@ Télécharger le ZIP PC depuis les [Releases](https://github.com/jojo58fr/DMC1_A
 
 Download the PC ZIP from [Releases](https://github.com/jojo58fr/DMC1_Arachnophobia_Mode_0.1/releases/latest), extract it, then open `Arachnophobia_mode.exe`. FR/EN interface, automatic backup and restore. **No Python installation required.**
 
+![Capture de l’installateur Arachnophobia mode / Arachnophobia mode installer screenshot](docs/images/installer.png)
+
 ## Aperçus / Previews
 
 Rendus des vrais maillages patchés, sans textures ni animations. Ce ne sont pas des captures en jeu ; la couleur, la pose et l’éclairage peuvent différer.
