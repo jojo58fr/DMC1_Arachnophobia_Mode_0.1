@@ -3,3 +3,11 @@ build/
 dist/
 __pycache__/
 *.spec
+*.nbz
+*.nbz.*
+*.emd
+*.pld
+*.arachno-backup
+*.log
+.env
+.env.*

@@ -3,6 +3,8 @@
 A mod for **Devil May Cry 1 — Devil May Cry HD Collection**, on PC (Steam).
 Version 0.1 · Created and developed by **TakuDev**.
 
+[Français](README_FR.md) · [Overview](README.md) · [Downloads](https://github.com/jojo58fr/DMC1_Arachnophobia_Mode_0.1/releases/latest)
+
 ## What the mod does
 
 Replaces a central part of the two targeted models with a red/orange sphere and hides the remaining mesh parts. Animations, attacks and collision data outside the mesh are unchanged.
@@ -43,3 +45,17 @@ Devil May Cry and its assets belong to their respective rights holders. Unoffici
 Sources are kept in the development folder. `installer.py` contains the reversible patch engine; `installer_gui.py` provides the FR/EN window; `patch.json` contains the replacement operations.
 To rebuild the package on Windows, run `build.ps1` with Python 3.10 or later installed on the development machine. The script creates a local build environment and uses PyInstaller. Python is only needed for development/building, not for the PC release.
 Detailed engine messages remain in French, including when using the English interface.
+
+## Model previews
+
+See the [original and replacement model previews](README.md#aperçus--previews). They come from the actual local meshes: untextured, unanimated renders, not in-game screenshots. Pose, lighting and in-game color may differ.
+
+## AI transparency
+
+The LLM agent **ChatGPT 6.1 Sol** helped TakuDev quickly understand the game’s structure and locate the 3D spider models so that replacement models could be integrated. The agent also helped prepare the installer, tests, previews, documentation and repository. TakuDev leads the project and performed the in-game tests.
+
+Full disclosure: [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
+
+## License
+
+TakuDev’s original contributions are dedicated under **CC0 1.0 Universal**: see [LICENSE](LICENSE). This dedication does not apply to game assets, models, screenshots or trademarks, or to third-party components bundled in the executable. See [NOTICE.md](NOTICE.md).

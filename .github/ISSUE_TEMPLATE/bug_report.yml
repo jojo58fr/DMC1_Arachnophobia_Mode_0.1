@@ -1,0 +1,21 @@
+name: Bug report / Rapport de bug
+description: Report an installer problem or a remaining spider.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Problème
+      description: Explain what happened and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Mission and room / Mission et salle
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and environment / Étapes et environnement
+      description: Game version, Windows version, mod version, other mods and steps to reproduce. Do not upload game files or backups.
+    validations:
+      required: true

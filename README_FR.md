@@ -3,6 +3,8 @@
 Mod pour **Devil May Cry 1 — Devil May Cry HD Collection**, sur PC (Steam).
 Version 0.1 · Création et développement : **TakuDev**.
 
+[English](README_EN.md) · [Accueil](README.md) · [Téléchargements](https://github.com/jojo58fr/DMC1_Arachnophobia_Mode_0.1/releases/latest)
+
 ## Ce que fait le mod
 
 Remplace une partie centrale des deux modèles ciblés par une sphère rouge/orange et masque les autres parties de leur maillage. Les animations, les attaques et les collisions hors maillage ne sont pas modifiées.
@@ -43,3 +45,17 @@ Devil May Cry et ses ressources appartiennent à leurs ayants droit respectifs. 
 Les sources sont conservées dans le dossier de développement. `installer.py` contient le moteur réversible ; `installer_gui.py` fournit la fenêtre FR/EN ; `patch.json` contient les opérations de remplacement.
 Pour reconstruire le paquet sous Windows, exécuter `build.ps1` avec Python 3.10 ou plus récent installé sur la machine de développement. Le script crée un environnement de compilation local et utilise PyInstaller. Python n’est requis que pour développer/compiler, pas pour utiliser le paquet PC.
 Les messages techniques détaillés du moteur restent en français, y compris dans l’interface anglaise.
+
+## Aperçus des modèles
+
+Voir les [aperçus des modèles originaux et de remplacement](README.md#aperçus--previews). Ils proviennent des vrais maillages locaux : ce sont des rendus sans textures ni animations, pas des captures en jeu. La pose, l’éclairage et la couleur en jeu peuvent différer.
+
+## Transparence sur l’utilisation de l’IA
+
+Un agent LLM, **ChatGPT 6.1 Sol**, a aidé TakuDev à comprendre rapidement la structure du jeu et à localiser les modèles 3D d’araignées afin d’y intégrer les modèles de remplacement. L’agent a aussi aidé à préparer l’installateur, les tests, les aperçus, la documentation et le dépôt. TakuDev porte le projet et a effectué les tests en jeu.
+
+Déclaration complète : [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
+
+## Licence
+
+Les contributions originales de TakuDev sont placées sous **CC0 1.0 Universal** : voir [LICENSE](LICENSE). Cette déclaration ne s’applique pas aux ressources, modèles, captures ou marques du jeu, ni aux composants tiers de l’exécutable. Voir [NOTICE.md](NOTICE.md).
